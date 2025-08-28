@@ -1,0 +1,167 @@
+:root{
+    --white: hsl(0, 0%, 100%);
+   --stone-100: hsl(30, 54%, 90%);
+   --stone-150: hsl(30, 18%, 87%);
+   --stone-600: hsl(30, 10%, 34%);
+   --stone-900: hsl(24, 5%, 18%);
+   --brown-800: hsl(14, 45%, 36%);
+   --rose-800: hsl(332, 51%, 32%);
+   --rose-50: hsl(330, 100%, 98%);
+   --font-primary: "Young Serif", serif;
+   --font-secondary:  "Outfit", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+img{
+    max-inline-size: 100%;
+    block-size: auto;;
+}
+
+body{
+    min-width: 100vw;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--stone-100);
+}
+
+.container{
+    width: min(100%, 48rem);
+    background-color: var(--white);
+    font-family: var(--font-primary);
+}
+
+.container_recipe{
+    padding: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.container li{
+    padding-left: 1rem;
+    font-family: var(--font-secondary);
+}
+
+.container_description{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.text_description{
+    font-family: var(--font-secondary);
+    font-size: 1.1rem;
+    color: var(--stone-600);
+}
+
+.heading_description{
+    font-size: 2rem;
+    font-weight: 400;
+    color: var(--stone-800);
+    line-height: 1;
+}
+
+.container_preparation{
+    background-color: var(--rose-50);
+    padding: 2rem;
+    font-family: var(--font-secondary);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.heading_preparation{
+    color: var(--rose-800);
+}
+
+.list_preparation{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    color: var(--stone-900);
+    padding-left: 2rem;
+}
+
+.list_preparation li::marker{
+    color: var(--rose-800);
+}
+
+.highlight{
+    font-weight: 800;
+}
+
+.card-recipe{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.card-recipe h2{
+    color: var(--brown-800);
+    font-weight: 500;
+}
+
+.card-recipe ul,
+.card-recipe ol{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding-left: 2rem;
+    color: var(--stone-600)
+}
+
+.card-recipe li::marker{
+    color: var(--brown-800);
+    font-weight: 600;
+}
+
+.card-recipe p{
+    font-family: var(--font-secondary);
+    color: var(--stone-600);
+}
+
+.table-nutrition{
+    display: flex;
+    flex-direction: column;
+    font-family: var(--font-secondary);
+    color: var(--stone-600);
+}
+
+.grid-table_nutrition{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    padding: 1rem 0 1rem 2.5rem;
+}
+
+.line-bottom{
+    border-bottom: 1px solid var(--stone-100);
+}
+
+.text-brown{
+    font-weight: 800;
+    color: var(--brown-800);
+}
+
+@media screen and (min-width: 48rem){
+    body{
+        padding: 2.5rem 0;
+    }
+
+    .container,
+    .header_hero img{
+        border-radius: .5rem;
+    }
+    .header_hero{
+        padding: 2.5rem;
+    }
+}
